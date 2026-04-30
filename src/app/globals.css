@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+
+:root {
+  --bg: #0a0a12;
+  --bg2: #0f0f1a;
+  --bg3: #13131f;
+  --blue: #a8c4f4;
+  --blue-soft: rgba(168, 196, 244, 0.12);
+  --blue-border: rgba(168, 196, 244, 0.2);
+  --pink: #f4a8d0;
+  --pink-soft: rgba(244, 168, 208, 0.12);
+  --pink-border: rgba(244, 168, 208, 0.2);
+  --text: #eeeaff;
+  --text-muted: rgba(238, 234, 255, 0.45);
+  --text-dim: rgba(238, 234, 255, 0.25);
+  --border: rgba(168, 196, 244, 0.1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+a { text-decoration: none; color: inherit; }
+
+button { cursor: pointer; font-family: 'DM Sans', sans-serif; }
+
+::selection {
+  background: rgba(168, 196, 244, 0.25);
+  color: var(--text);
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--blue-border); border-radius: 4px; }
